@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 const connectDatabase = async () => {
-  const mongoUri = process.env.MONGODB_URI;
+  const mongoUri = process.env.MONGO_URL;
 
   if (!mongoUri) {
     throw new Error("MONGODB_URI is not defined in the environment");
