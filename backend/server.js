@@ -23,7 +23,7 @@ const startServer = async () => {
       cors: {
         origin:
           process.env.CLIENT_URL ||
-          // "https://ppcl6frs-5000.inc1.devtunnels.ms/",
+          // "https://5dqb487w-5173.inc1.devtunnels.ms",
           "http://localhost:5173",
         credentials: true,
       },

@@ -53,7 +53,7 @@ export const getNearbyUsers = asyncHandler(
     try {
       const { lat, lng } = req.query;
 
-      console.log("========== NEARBY DEBUG ==========");
+      // console.log("========== NEARBY DEBUG ==========");
       console.log("Current User:", req.user._id);
       console.log("Lat:", lat);
       console.log("Lng:", lng);

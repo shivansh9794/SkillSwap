@@ -8,6 +8,13 @@ const api = axios.create({
   },
 });
 
+// const api = axios.create({
+//   baseURL: "https://5dqb487w-5000.inc1.devtunnels.ms/api",
+//   headers: {
+//     "Content-Type": "application/json",
+//   },
+// });
+
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("skillswap_token");
 
